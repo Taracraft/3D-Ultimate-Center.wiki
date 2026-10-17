@@ -22,6 +22,6 @@ Für mehrere Teile helfen zusätzliche Druckplatten und eine eindeutige Objektbe
 
 ## Voraussetzungen und Paketstand
 
-Für CAD und Projektverwaltung benötigst du eine eingerichtete Studio-Oberfläche. Slicing setzt zusätzlich einen erreichbaren Server mit geeigneten Engines und Profilen voraus. Die HACS-Repositorystruktur ist vorbereitet; ein vollständiger veröffentlichter HACS-Download und die vollständige Engine-Runtime stehen weiterhin aus. Öffentliche Quellen und erfolgreiche automatisierte Tests bedeuten daher noch keine vollständige Installations- oder Funktionsfreigabe.
+Für CAD und Projektverwaltung benötigst du eine eingerichtete Studio-Oberfläche. Studio 6.0.0 ist veröffentlicht und kann über HACS im normalen Repositorymodus bezogen werden. Slicing setzt zusätzlich einen erreichbaren Server mit geeigneten Engines und Profilen voraus; die vollständige Engine-Runtime steht weiterhin aus. Konkrete Installations- und Funktionsnachweise werden getrennt vom veröffentlichten Quellstand dokumentiert.
 
 Falls ein Schritt scheitert, sichere den Arbeitsstand und grenze den betroffenen Bereich mit der [Fehlerhilfe](https://github.com/Taracraft/3D-Ultimate-Center/wiki/Fehlerhilfe) ein. Das erwartete Ergebnis des Einstiegs ist ein nachvollziehbar vorbereitetes Projekt. Eine tatsächliche Druckfreigabe erfolgt gesondert.
